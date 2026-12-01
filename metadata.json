@@ -1,0 +1,6 @@
+{
+  "name": "온도핏 (OndoFit) - 날씨 맞춤 옷차림 & 패션 구매 가이드",
+  "description": "지역을 입력하면 실시간 날씨와 체감온도, 일교차를 분석하여 더울까 추울까 고민을 없애주는 맞춤 옷차림 추천 및 무신사·29CM·네이버 쇼핑 구매처 연결 서비스",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
