@@ -13,15 +13,20 @@ import {
   WeatherData,
 } from '../types';
 
+const BASE_URL =
+  typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL
+    ? import.meta.env.BASE_URL
+    : '/';
+
 export const OUTFIT_IMAGES = {
-  hero: '/images/hero_fashion_weather.jpg',
-  casualLayer: '/images/outfit_casual_layer.jpg',
-  warmCoat: '/images/outfit_warm_coat.jpg',
-  coolLinen: '/images/outfit_cool_linen.jpg',
-  winterPuffer: '/images/lookbook_winter_puffer.jpg',
-  gorpcoreSeoul: '/images/lookbook_gorpcore_seoul.jpg',
-  hannamDate: '/images/lookbook_hannam_date.jpg',
-  studio3dPreview: '/images/studio_3d_preview.jpg',
+  hero: `${BASE_URL}images/hero_fashion_weather.jpg`,
+  casualLayer: `${BASE_URL}images/outfit_casual_layer.jpg`,
+  warmCoat: `${BASE_URL}images/outfit_warm_coat.jpg`,
+  coolLinen: `${BASE_URL}images/outfit_cool_linen.jpg`,
+  winterPuffer: `${BASE_URL}images/lookbook_winter_puffer.jpg`,
+  gorpcoreSeoul: `${BASE_URL}images/lookbook_gorpcore_seoul.jpg`,
+  hannamDate: `${BASE_URL}images/lookbook_hannam_date.jpg`,
+  studio3dPreview: `${BASE_URL}images/studio_3d_preview.jpg`,
 };
 
 interface MallScheduleRule {

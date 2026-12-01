@@ -35,7 +35,7 @@ const CAMERA_PRESETS: CameraPreset[] = [
   { id: 'back', label: '뒷모습 디테일', offset: [-0.32, 0.36, -2.5], targetYFactor: 0.5 },
 ];
 
-const DEFAULT_MODEL_URL = '/models/autumn-look.glb';
+const DEFAULT_MODEL_URL = `${import.meta.env.BASE_URL}models/autumn-look.glb`;
 
 // Module-scope reusable math helpers (zero GC inside animation loop)
 const _desiredCamPos = new THREE.Vector3(0.35, 1.32, 2.75);
@@ -201,7 +201,7 @@ function getStudioBackdropHex(theme?: AtmosphericTheme, mode: StudioLightingMode
   return theme.isDaytime ? '#2E2119' : '#1B1418';
 }
 
-const STUDIO_PREVIEW_IMAGE = '/images/studio_3d_preview.jpg';
+const STUDIO_PREVIEW_IMAGE = `${import.meta.env.BASE_URL}images/studio_3d_preview.jpg`;
 THREE.Cache.enabled = true;
 
 interface Outfit3DShowcaseProps {
